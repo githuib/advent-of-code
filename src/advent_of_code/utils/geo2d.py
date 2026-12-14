@@ -3,7 +3,8 @@ from collections.abc import Mapping, MutableMapping, Set
 from dataclasses import dataclass
 from functools import cache, cached_property
 from math import hypot
-from typing import TYPE_CHECKING, Literal, Self
+from typing import Literal, Self
+lazy from collections.abc import Callable, Iterable, Iterator
 
 from based_utils.class_utils import WithClearablePropertyCache
 from based_utils.cli import term_size
@@ -15,9 +16,6 @@ from kleur import Color, Colored, ColorStr
 
 from advent_of_code import C
 from advent_of_code.utils import lowlighted
-
-if TYPE_CHECKING:
-    from collections.abc import Callable, Iterable, Iterator
 
 type P2 = tuple[int, int]
 type Range = tuple[int, int]
@@ -603,10 +601,10 @@ class P2D:
 #         raise NotImplementedError
 #
 #     # @overload
-#     # def get(self, point: MatrixKeyT, default: int) -> int: ...  # type: ignore[override]
+#     # def get(self, point: MatrixKeyT, default: int) -> int: ...
 #     #
 #     # @overload
-#     # def get(self, point: MatrixKeyT, default: None) -> int | None: ...  # type: ignore[override]
+#     # def get(self, point: MatrixKeyT, default: None) -> int | None: ...
 #
 #     def get(self, point: P2D, default: int = None) -> int | None:  # type: ignore[override]
 #         try:

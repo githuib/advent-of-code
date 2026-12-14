@@ -1,4 +1,5 @@
-from typing import TYPE_CHECKING, NamedTuple
+from typing import NamedTuple
+lazy from collections.abc import Iterator
 
 from based_utils.algo import DijkstraState
 from based_utils.math import mods
@@ -6,9 +7,6 @@ from based_utils.math import mods
 from advent_of_code import log
 from advent_of_code.problems import NumGridProblem
 from advent_of_code.utils.geo2d import P2, NumGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class Constants:

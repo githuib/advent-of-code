@@ -1,13 +1,10 @@
 from abc import ABC
 from enum import IntEnum
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable, Iterator
 
 from more_itertools import last
 
 from advent_of_code.problems import OneLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable, Iterator
 
 
 class ParamMode(IntEnum):

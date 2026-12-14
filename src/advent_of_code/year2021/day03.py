@@ -1,12 +1,9 @@
 from abc import ABC, abstractmethod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Sequence
 
 from based_utils.data import bits_to_int
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Sequence
 
 
 def winning_bit(codes: Sequence[list[bool]], *, inverse: bool) -> bool:

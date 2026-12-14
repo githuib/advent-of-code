@@ -1,11 +1,8 @@
 from abc import ABC, abstractmethod
 from functools import cache
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 type Criteria = tuple[int, ...]  # tuple because @cache wants something hashable
 

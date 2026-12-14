@@ -1,5 +1,5 @@
 from abc import ABC
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable, Mapping
 
 from more_itertools import split_when
 
@@ -7,9 +7,6 @@ from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem, NoSolutionFoundError
 from advent_of_code.utils.geo2d import DOWN, LEFT, P2, RIGHT, UP, CharGrid2
 from advent_of_code.utils.geo3d import P3D, Dir3D, Rotation90deg3D, Trans3
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable, Mapping
 
 DIRECTIONS = [RIGHT, DOWN, LEFT, UP]
 

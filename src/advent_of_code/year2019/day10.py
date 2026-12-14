@@ -1,15 +1,11 @@
 from abc import ABC
 from math import atan2, pi
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator, Set
 
 from more_itertools import nth
 
 from advent_of_code.problems import CharGridProblem, NoSolutionFoundError
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator, Set
-
-    from advent_of_code.utils.geo2d import P2
+lazy from advent_of_code.utils.geo2d import P2
 
 
 def asteroids_grouped_by_angle(laser: P2, objects: Set[P2]) -> dict[float, list[P2]]:

@@ -1,10 +1,7 @@
 from abc import ABC, abstractmethod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from advent_of_code.problems import OneLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 def invalid(lo: str, hi: str, d: int) -> set[int]:

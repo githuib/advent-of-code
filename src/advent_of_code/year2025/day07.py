@@ -1,18 +1,14 @@
 from abc import ABC, abstractmethod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from based_utils.interpol import LinearMapping, LogarithmicMapping
 from kleur import Color, Colored, ColorStr
 from more_itertools import last
+lazy from based_utils.cli import Lines
 
 from advent_of_code import C, log
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils.geo2d import P2, MutableNumGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
-
-    from based_utils.cli import Lines
 
 
 def parse(s: str) -> int:

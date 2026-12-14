@@ -1,12 +1,9 @@
 from abc import ABC
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable
 
 from more_itertools import transpose
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable
 
 
 class Board:

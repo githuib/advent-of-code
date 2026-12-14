@@ -1,15 +1,12 @@
 from abc import ABC
 from enum import IntEnum
-from typing import TYPE_CHECKING
+lazy from collections.abc import Sequence
 
 from based_utils.cli import human_readable_duration, timed
 
 from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils.geo3d import P3D, Dir3D, Grid3D, Span3D
-
-if TYPE_CHECKING:
-    from collections.abc import Sequence
 
 
 class Mat(IntEnum):

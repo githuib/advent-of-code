@@ -2,20 +2,17 @@ from abc import ABC
 from dataclasses import dataclass
 from functools import cached_property
 from math import lcm
-from typing import TYPE_CHECKING, NamedTuple
+from typing import NamedTuple
+lazy from collections.abc import Iterator
 
 from based_utils.algo import AStarState
 from kleur import Color
+lazy from kleur import ColorStr
 
 from advent_of_code import C, log
 from advent_of_code.problems import CharGridProblem
 from advent_of_code.utils import lowlighted
 from advent_of_code.utils.geo2d import DOWN, LEFT, P2, RIGHT, UP, manhattan_dist_2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
-
-    from kleur import ColorStr
 
 DIRECTION_TILES: list[str] = ["^", "v", "<", ">"]
 TILES = [*DIRECTION_TILES, "."]

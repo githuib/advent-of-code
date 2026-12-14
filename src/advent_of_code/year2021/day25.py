@@ -1,19 +1,15 @@
 from collections.abc import Set
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from based_utils.iterators import first_duplicate
 from ternimator import AnimParams, animate
 from ternimator.animations import animated_lines, flashing, moving_forward
+lazy from kleur import ColorStr
 
 from advent_of_code import C, log
 from advent_of_code.problems import CharGridProblem, MultiLineProblem
 from advent_of_code.utils import lowlighted
 from advent_of_code.utils.geo2d import P2, CharGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
-
-    from kleur import ColorStr
 
 type SeaCucumbers = tuple[Set[P2], Set[P2]]
 

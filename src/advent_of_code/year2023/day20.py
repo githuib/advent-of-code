@@ -1,14 +1,11 @@
 from abc import ABC, abstractmethod
 from collections import Counter, deque
 from math import lcm
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from more_itertools import consume
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class Module(ABC):

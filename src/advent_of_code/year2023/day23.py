@@ -1,17 +1,14 @@
 from abc import ABC, abstractmethod
 from functools import cached_property
 from itertools import pairwise
-from typing import TYPE_CHECKING
 
 from igraph import EdgeSeq, Graph, Layout, plot  # type: ignore[import-untyped]
 from matplotlib import pyplot as plt
+lazy from matplotlib.axes import Axes
 
 from advent_of_code import log
 from advent_of_code.problems import CharGridProblem
 from advent_of_code.utils.geo2d import DOWN, P2, RIGHT, CharGrid2
-
-if TYPE_CHECKING:
-    from matplotlib.axes import Axes
 
 
 class _Problem(CharGridProblem[int], ABC):

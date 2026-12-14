@@ -1,12 +1,9 @@
 from abc import ABC
 from collections import Counter
 from math import ceil
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable, Iterator
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable, Iterator
 
 
 class _Problem(MultiLineProblem[int], ABC):
@@ -49,9 +46,9 @@ class _Problem(MultiLineProblem[int], ABC):
     def required_ore(self, fuel: int = 1) -> int:
         required = Counter({"FUEL": fuel})
         while True:
-            yield_chemical, desired_amount = sorted(
+            yield_chemical, desired_amount = min(
                 required.items(), key=lambda x: self.scores[x[0]]
-            )[0]
+            )
             if yield_chemical in self.reactions:
                 yield_amount, required_chemicals = self.reactions[yield_chemical]
 

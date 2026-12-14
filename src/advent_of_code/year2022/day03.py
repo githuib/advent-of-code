@@ -1,11 +1,8 @@
 from abc import abstractmethod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils import lower_to_num, upper_to_num
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class _Problem(MultiLineProblem[int]):

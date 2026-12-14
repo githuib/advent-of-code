@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable, Iterator
 
 from based_utils.interpol import LinearMapping, NumberMapping
 from based_utils.iterators import polarized
@@ -9,9 +9,6 @@ from ternimator import AnimParams
 from advent_of_code import C, log
 from advent_of_code.problems import CharGridProblem
 from advent_of_code.utils.geo2d import P2, MutableNumGrid2, all_directions
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable, Iterator
 
 type Rolls = list[tuple[P2, int]]
 

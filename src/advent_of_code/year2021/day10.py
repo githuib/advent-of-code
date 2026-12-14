@@ -1,10 +1,8 @@
 from abc import ABC
-from typing import TYPE_CHECKING, Literal, cast
+from typing import Literal, cast
+lazy from collections.abc import Iterator
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 brackets = {"(": ")", "[": "]", "{": "}", "<": ">"}
 broken_scores = {None: 0, ")": 3, "]": 57, "}": 1197, ">": 25137}

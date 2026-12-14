@@ -1,13 +1,10 @@
 from abc import ABC
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable
 
 from based_utils.data import compose_number, invert_dict
 from more_itertools import partition
 
 from advent_of_code.problems import ParsedProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable
 
 
 def __parse_codes(s: str) -> list[str]:

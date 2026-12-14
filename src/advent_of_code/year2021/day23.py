@@ -3,7 +3,8 @@ from collections.abc import Hashable
 from copy import copy
 from dataclasses import dataclass, field
 from functools import cached_property
-from typing import TYPE_CHECKING, NamedTuple
+from typing import NamedTuple
+lazy from collections.abc import Iterator
 
 from based_utils.algo import DijkstraState
 from kleur import Highlighter
@@ -12,9 +13,6 @@ from ternimator import AnimParams
 from advent_of_code import C, log
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils import lowlighted, upper_to_num
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 @dataclass

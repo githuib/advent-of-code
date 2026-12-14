@@ -1,6 +1,6 @@
 from enum import IntEnum
 from itertools import batched
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from based_utils.math import compare
 from more_itertools import last
@@ -10,9 +10,6 @@ from advent_of_code import log
 from advent_of_code.utils.geo2d import MutableCharGrid2
 
 from .intcode import IntcodeProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class Tile(IntEnum):

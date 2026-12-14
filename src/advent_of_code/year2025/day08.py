@@ -1,15 +1,12 @@
 from abc import ABC
 from itertools import combinations
 from math import prod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from more_itertools import first, last, nth_or_last
 
 from advent_of_code.problems import ParsedProblem
 from advent_of_code.utils.geo3d import P3D, dist_3
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class _Problem(ParsedProblem[tuple[int, int, int], int], ABC):

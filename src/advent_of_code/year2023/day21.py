@@ -1,5 +1,6 @@
 from abc import ABC
-from typing import TYPE_CHECKING, NamedTuple, Self
+from typing import NamedTuple, Self
+lazy from collections.abc import Iterator
 
 from based_utils.algo import BFSState
 from based_utils.iterators import repeat_transform
@@ -7,11 +8,7 @@ from more_itertools import last
 
 from advent_of_code import log
 from advent_of_code.problems import CharGridProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
-
-    from advent_of_code.utils.geo2d import P2, CharGrid2
+lazy from advent_of_code.utils.geo2d import P2, CharGrid2
 
 
 class Constants(NamedTuple):

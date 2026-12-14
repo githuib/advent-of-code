@@ -1,11 +1,8 @@
 from abc import ABC
 from collections import defaultdict
-from typing import TYPE_CHECKING
+lazy from collections.abc import Set
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Set
 
 
 class _Problem(MultiLineProblem[int], ABC):

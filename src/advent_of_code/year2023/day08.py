@@ -1,17 +1,13 @@
 from abc import ABC
 from itertools import cycle, takewhile
 from math import lcm
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from more_itertools import ilen
+lazy from based_utils.iterators import Predicate
 
 from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
-
-    from based_utils.iterators import Predicate
 
 
 class _Problem(MultiLineProblem[int], ABC):

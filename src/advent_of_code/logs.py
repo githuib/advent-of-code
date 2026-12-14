@@ -2,15 +2,12 @@ from collections.abc import Callable, Iterator
 from functools import cached_property
 from logging import Formatter, LogRecord
 from pprint import pformat
-from typing import TYPE_CHECKING
 
 from based_utils.cli import ConsoleHandlers, LogLevel, LogMeister, term_size
 from based_utils.data import consume
 from kleur import GREY, Colored, Colors
 from ternimator import animate_iter
-
-if TYPE_CHECKING:
-    from ternimator import AnimParams
+lazy from ternimator import AnimParams
 
 
 class LogFormatter(Formatter):

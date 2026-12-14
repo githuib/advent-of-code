@@ -1,10 +1,7 @@
 from collections import Counter
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class _Problem(MultiLineProblem[int]):

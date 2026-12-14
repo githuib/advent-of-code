@@ -1,5 +1,5 @@
 from abc import ABC
-from typing import TYPE_CHECKING
+lazy from collections.abc import Set
 
 from based_utils.iterators import split_items
 from parse import parse  # type: ignore[import-untyped]
@@ -7,9 +7,6 @@ from parse import parse  # type: ignore[import-untyped]
 from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils.geo3d import P3D, ROTATIONS_3D
-
-if TYPE_CHECKING:
-    from collections.abc import Set
 
 
 class _Problem(MultiLineProblem[int], ABC):

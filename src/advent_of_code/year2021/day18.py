@@ -2,12 +2,9 @@ from abc import ABC, abstractmethod
 from ast import literal_eval
 from functools import reduce
 from itertools import permutations
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator, Sequence
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator, Sequence
 
 
 class Node(ABC):

@@ -1,12 +1,9 @@
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from parse import with_pattern  # type: ignore[import-untyped]
 
 from advent_of_code.problems import ParsedProblem
 from advent_of_code.utils.geo2d import P2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class Knot:

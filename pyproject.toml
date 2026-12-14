@@ -3,7 +3,7 @@ name = "advent-of-code"
 version = "808.303.1"
 description = "Advent of Code"
 authors = [{ name = "Huib Piguillet", email = "huib@proton.me" }]
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 dependencies = [
   "based-utils[iter]",
   "cairocffi",
@@ -36,7 +36,7 @@ ternimator = { path = "../ternimator", editable = true }
 aoc_solve = "advent_of_code.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.9.3,<0.10.0"]
+requires = ["uv_build>=0.13.15,<0.14"]
 build-backend = "uv_build"
 
 [tool.powerchord]
@@ -92,6 +92,9 @@ ignore = [
   # flake8-commas (COM)
   # warning: The following rule may cause conflicts when used with the formatter: `COM812`
   "COM812", # https://docs.astral.sh/ruff/rules/missing-trailing-comma/	Trailing comma missing
+
+  # flake8-copyright
+  "CPY001", # missing-copyright-notice  Missing copyright notice at top of file 	pedantic
 
   # flake8-bandit (S)
   "S101", # https://docs.astral.sh/ruff/rules/assert/ Use of `assert` detected

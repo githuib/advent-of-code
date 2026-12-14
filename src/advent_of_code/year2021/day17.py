@@ -1,12 +1,9 @@
 from abc import ABC
-from typing import TYPE_CHECKING
 
 from parse import parse  # type: ignore[import-untyped]
 
 from advent_of_code.problems import OneLineProblem
-
-if TYPE_CHECKING:
-    from advent_of_code.utils.geo2d import P2
+lazy from advent_of_code.utils.geo2d import P2
 
 
 def shoot(x_range: P2, y_range: P2, v: P2) -> int | None:

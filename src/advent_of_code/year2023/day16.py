@@ -1,13 +1,10 @@
 from abc import ABC
 from collections import deque
-from typing import TYPE_CHECKING
+lazy from collections.abc import Set
 
 from advent_of_code import log
 from advent_of_code.problems import CharGridProblem
 from advent_of_code.utils.geo2d import DOWN, LEFT, P2, RIGHT, UP
-
-if TYPE_CHECKING:
-    from collections.abc import Set
 
 
 class _Problem(CharGridProblem[int], ABC):

@@ -1,18 +1,15 @@
 from abc import ABC
 from collections import deque
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable
 
 from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable
 
 
 class ALU:
     def __init__(self) -> None:
         self.vars: dict[str, int] = {}
-        self.inputs: deque[int] = deque([])
+        self.inputs: deque[int] = deque()
 
     def run_program(self, lines: Iterable[str], inputs: Iterable[int]) -> None:
         self.vars = {"w": 0, "x": 0, "y": 0, "z": 0}

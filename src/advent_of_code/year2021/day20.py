@@ -1,14 +1,12 @@
 from abc import ABC
-from typing import TYPE_CHECKING, Self
+from typing import Self
+lazy from collections.abc import Iterable
 
 from based_utils.data import bits_to_int
 
 from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils.geo2d import BitGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable
 
 
 class Image:

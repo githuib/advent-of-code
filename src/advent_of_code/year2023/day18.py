@@ -1,11 +1,8 @@
 from abc import ABC, abstractmethod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils.geo2d import DOWN, LEFT, P2, RIGHT, UP, grid_area
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 DIRS_STR = "RDLU"
 DIRS = dict(zip(DIRS_STR, [RIGHT, DOWN, LEFT, UP], strict=True))

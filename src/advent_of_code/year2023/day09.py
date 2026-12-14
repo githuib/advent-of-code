@@ -1,13 +1,10 @@
 from itertools import pairwise
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator, Sequence
 
 from based_utils.class_utils import Unique
 
 from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator, Sequence
 
 
 class Problem1(MultiLineProblem[int]):

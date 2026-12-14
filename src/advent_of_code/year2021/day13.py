@@ -1,17 +1,14 @@
 from abc import ABC
 from collections import deque
-from typing import TYPE_CHECKING
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from advent_of_code.utils.geo2d import P2
+lazy from advent_of_code.utils.geo2d import P2
 
 
 class _Problem[T](MultiLineProblem[T], ABC):
     def __init__(self) -> None:
         self.points: set[P2] = set()
-        self._folds: deque[tuple[str, int]] = deque([])
+        self._folds: deque[tuple[str, int]] = deque()
 
         parse_fold = False
         for line in self.lines:

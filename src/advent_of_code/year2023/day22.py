@@ -1,12 +1,9 @@
 from abc import ABC
-from typing import TYPE_CHECKING
 
 from advent_of_code import log
 from advent_of_code.problems import ParsedProblem
 from advent_of_code.utils.geo3d import P3D
-
-if TYPE_CHECKING:
-    from advent_of_code.utils.geo2d import P2
+lazy from advent_of_code.utils.geo2d import P2
 
 
 class Brick:

@@ -1,14 +1,12 @@
 from abc import ABC
-from typing import TYPE_CHECKING, NamedTuple, Self
+from typing import NamedTuple, Self
+lazy from collections.abc import Iterator
 
 from based_utils.algo import DijkstraState
 
 from advent_of_code import log
 from advent_of_code.problems import NumGridProblem
 from advent_of_code.utils.geo2d import DOWN, LEFT, P2, RIGHT, UP, NumGrid2, Range
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 class Constants:

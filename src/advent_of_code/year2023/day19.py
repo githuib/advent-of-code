@@ -1,14 +1,11 @@
 from abc import ABC
 from math import prod
 from operator import gt, lt
-from typing import TYPE_CHECKING
+lazy from collections.abc import Mapping
 
 from more_itertools import split_at
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Mapping
 
 type Check = tuple[str, str, int]
 type Rule = tuple[Check, str]

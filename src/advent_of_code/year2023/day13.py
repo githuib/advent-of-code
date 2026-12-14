@@ -1,13 +1,10 @@
 from abc import ABC
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator, Sequence
 
 from more_itertools import split_at
 
 from advent_of_code.problems import MultiLineProblem, NoSolutionFoundError
 from advent_of_code.utils.geo2d import CharGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator, Sequence
 
 
 class _Problem(MultiLineProblem[int], ABC):

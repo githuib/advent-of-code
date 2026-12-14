@@ -1,12 +1,9 @@
 from abc import ABC
 from copy import copy
 from itertools import permutations
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable
 
 from .intcode import IntcodeProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable
 
 
 class _Problem(IntcodeProblem[int], ABC):

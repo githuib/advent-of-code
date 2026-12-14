@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 from itertools import pairwise
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from kleur import GREY, ColorStr
 from parse import parse  # type: ignore[import-untyped]
@@ -10,9 +10,6 @@ from advent_of_code import C, log
 from advent_of_code.problems import MultiLineProblem
 from advent_of_code.utils import lowlighted
 from advent_of_code.utils.geo2d import P2, MutableCharGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 MC = [
     (".", GREY.very_dark),  # air

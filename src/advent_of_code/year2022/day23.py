@@ -1,7 +1,7 @@
 from abc import ABC
 from collections import defaultdict
 from itertools import count
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator, Set
 
 from based_utils.iterators import first_duplicate
 from more_itertools import nth_or_last
@@ -21,9 +21,6 @@ from advent_of_code.utils.geo2d import (
     NumGrid2,
     all_directions,
 )
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator, Set
 
 DIRECTIONS = [
     (UP, {UP, LEFT_UP, RIGHT_UP}),

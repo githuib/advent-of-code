@@ -1,4 +1,4 @@
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable, Iterator
 
 from more_itertools import last
 
@@ -6,9 +6,6 @@ from advent_of_code import log
 from advent_of_code.utils.geo2d import P2, CharGrid2
 
 from .intcode import IntcodeProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable, Iterator
 
 # ORDER = [0, 3, 1, 2]  # UP, RIGHT, DOWN, LEFT
 

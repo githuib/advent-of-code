@@ -1,7 +1,7 @@
 import sys
 from argparse import ArgumentParser, Namespace
 from datetime import UTC, datetime
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from based_utils.cli import (
     LogLevel,
@@ -16,9 +16,6 @@ from advent_of_code import C
 
 from . import log
 from .problems import InputMode, NoSolutionFoundError, PuzzleData, load_problem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 def solution_lines[T](my_solution: T, actual_solution: T | None) -> Iterator[str]:

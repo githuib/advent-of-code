@@ -2,7 +2,7 @@ from abc import ABC
 from collections import deque
 from collections.abc import Iterable
 from itertools import count, cycle
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from based_utils.algo import detect_cycle
 from more_itertools import nth_or_last, unzip
@@ -11,9 +11,6 @@ from ternimator import AnimParams
 from advent_of_code import log
 from advent_of_code.problems import OneLineProblem
 from advent_of_code.utils.geo2d import CharGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 MAX_HEIGHT = 65
 

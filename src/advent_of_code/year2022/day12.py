@@ -1,20 +1,17 @@
 from abc import ABC
 from dataclasses import dataclass
-from typing import TYPE_CHECKING, NamedTuple
+from typing import NamedTuple
+lazy from collections.abc import Iterator
 
 from based_utils.algo import AStarState, BFSState, DijkstraState, State
 from based_utils.cli import Table, human_readable_duration, timed
 from kleur import Colored, ColorStr, Highlighter
+lazy from kleur import Color
 
 from advent_of_code import C, log
 from advent_of_code.problems import NumGridProblem
 from advent_of_code.utils import lower_to_num, num_to_lower
 from advent_of_code.utils.geo2d import P2, NumGrid2
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
-
-    from kleur import Color
 
 
 @dataclass

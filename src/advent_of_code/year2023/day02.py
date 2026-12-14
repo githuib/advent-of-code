@@ -1,14 +1,11 @@
 import re
 from abc import ABC
 from math import prod
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterator
 
 from based_utils.data import grouped_by_key
 
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterator
 
 
 def parsed_line(line: str) -> Iterator[tuple[str, int]]:

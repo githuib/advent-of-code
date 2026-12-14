@@ -1,17 +1,13 @@
 from abc import ABC
 from functools import reduce
 from itertools import batched
-from typing import TYPE_CHECKING
+lazy from collections.abc import Iterable, Iterator
 
 from more_itertools import split_at
 
 from advent_of_code import log
 from advent_of_code.problems import MultiLineProblem
-
-if TYPE_CHECKING:
-    from collections.abc import Iterable, Iterator
-
-    from advent_of_code.utils.geo2d import Range
+lazy from advent_of_code.utils.geo2d import Range
 
 type MapEntry = tuple[int, int, int]
 

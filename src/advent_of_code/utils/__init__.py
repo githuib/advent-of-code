@@ -1,9 +1,6 @@
-from typing import TYPE_CHECKING
+lazy from collections.abc import Callable
 
 from kleur import Color, Colored, ColorStr
-
-if TYPE_CHECKING:
-    from collections.abc import Callable
 
 _LOWER_ALPHABET_START = ord("a") - 1
 
