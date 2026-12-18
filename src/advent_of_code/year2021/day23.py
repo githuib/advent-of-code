@@ -206,9 +206,7 @@ class _Problem(MultiLineProblem[int], ABC):
             yield from state.to_lines()
             yield ""
 
-        log.debug_animated(
-            enumerate(path.states), AnimParams(item_to_lines=fmt, fps=10)
-        )
+        log.debug_animated(enumerate(path.states), AnimParams(item_to_lines=fmt, fps=3))
         return path.length
 
 

@@ -1,4 +1,4 @@
-from based_utils.iterators import repeat_transform
+from based_utils.iterators import repeat_transform_while
 
 from advent_of_code.problems import MultiLineProblem
 
@@ -9,7 +9,9 @@ def total_fuel(mass: int) -> int:
 
 def total_fuel_advanced(mass: int) -> int:
     return sum(
-        repeat_transform(mass, transform=total_fuel, while_condition=lambda f: f > 0)
+        repeat_transform_while(
+            mass, transform=total_fuel, while_condition=lambda f: f > 0
+        )
     )
 
 

@@ -21,7 +21,7 @@ class _Problem(MultiLineProblem[int], ABC):
 
     def calx(self) -> Iterator[int]:
         *rows, ops_line = equalized_lines(self.lines)
-        operators = list(split_when_changed(ops_line, lambda c: c != " "))
+        operators = list(split_when_changed(ops_line, predicate=lambda c: c != " "))
         columns = transpose(split_into(r, [len(s) for s in operators]) for r in rows)
         for col, op in zip(columns, operators, strict=True):
             numbers = filter_non_empty(cleanup(n) for n in self.transform_column(col))

@@ -1,5 +1,5 @@
 from ternimator import AnimParams, animate
-from ternimator.animations import animated_lines, changing_colors, fuck_me_sideways
+from ternimator.animations import animated_lines, changing_colors, fsck_me_sideways
 
 from advent_of_code.problems import MultiLineProblem
 
@@ -56,7 +56,7 @@ GNOME = r"""
 class Problem2(MultiLineProblem[None]):
     def solution(self) -> None:
         """Day 25 didn't have a part 2."""
-        anim = animated_lines(GNOME, fuck_me_sideways(), changing_colors())
+        anim = animated_lines(GNOME, fsck_me_sideways(), changing_colors())
         animate(anim, AnimParams(fps=30, loop=True))
 
 
